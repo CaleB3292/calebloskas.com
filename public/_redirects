@@ -9,5 +9,10 @@
 /deal-review /DealReview/ 301
 /ramp /Ramp/ 301
 /ramp/ /Ramp/ 301
-/scorecard /Scorecard/ 301
-/scorecard/ /Scorecard/ 301
+/Scorecard /InterviewGuide/ 301
+/Scorecard/ /InterviewGuide/ 301
+/scorecard /InterviewGuide/ 301
+/scorecard/ /InterviewGuide/ 301
+/interviewguide /InterviewGuide/ 301
+/interviewguide/ /InterviewGuide/ 301
+/interview-guide /InterviewGuide/ 301
