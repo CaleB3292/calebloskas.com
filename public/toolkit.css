@@ -70,6 +70,14 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-ra
   border-radius: 999px; padding: 6px 14px;
 }
 
+.btn-template {
+  align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px;
+  border-radius: 999px; background: var(--gold); color: var(--navy-deep);
+  font-size: 15px; font-weight: 800; text-decoration: none;
+}
+.btn-template:hover { background: #d6ba84; color: var(--navy-deep); }
+.btn-note { font-size: 13px; color: var(--soft); margin: 0; }
+
 /* Sections */
 .section { padding: 72px 0; }
 .section.alt { background: var(--cream-2); }
